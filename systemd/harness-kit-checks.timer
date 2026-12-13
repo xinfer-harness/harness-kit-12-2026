@@ -1,0 +1,10 @@
+# Runs trial:checks every 15 minutes (task #175, docs/SETUP.md section 8).
+[Unit]
+Description=Sam's merged checks for the harness trial, every 15 minutes
+
+[Timer]
+OnCalendar=*:0/15
+Persistent=false
+
+[Install]
+WantedBy=timers.target

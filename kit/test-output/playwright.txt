@@ -1,0 +1,32 @@
+  ✓  13 [chromium] › tests/e2e/table.spec.ts:101:1 › when time runs out, every page warns; a waiting leader keeps the warning and the timer shows 0 (9.8s)
+
+
+  1) [chromium] › tests/e2e/tribute.spec.ts:7:1 › tribute on the page: places, the cards that may go, both cards on the table (R22) 
+
+    Error: expect(received).toBeGreaterThan(expected)
+
+    Expected: > 0
+    Received:   0
+
+      56 |     if (((await page.getByRole('region', { name, exact: true }).textContent()) ?? '').includes(markedName)) shown++;
+      57 |   }
+    > 58 |   expect(shown).toBeGreaterThan(0);
+         |                 ^
+      59 |   // After the first play, the marks and the tribute status go.
+      60 |   await expect(page.getByRole('status', { name: 'turn' })).not.toHaveText('Tribute', { timeout: 10000 });
+      61 | });
+        at /app/tests/e2e/tribute.spec.ts:58:17
+
+    Error Context: test-results/tribute-tribute-on-the-pag-d5ae0-oth-cards-on-the-table-R22--chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/tribute-tribute-on-the-pag-d5ae0-oth-cards-on-the-table-R22--chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace test-results/tribute-tribute-on-the-pag-d5ae0-oth-cards-on-the-table-R22--chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests/e2e/tribute.spec.ts:7:1 › tribute on the page: places, the cards that may go, both cards on the table (R22) 
+  13 passed (14.9s)

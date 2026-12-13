@@ -1,0 +1,24 @@
+✔ adds two numbers (1.090463ms)
+✖ seats four players at a table (1.269374ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 1
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 92.452872
+
+✖ failing tests:
+
+test at ../../../../../../../..nt/x.test.mjs:4:1
+✖ seats four players at a table (1.269374ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  3 !== 4
+  
+      at TestContext.<anonymous> (file:///app/nt/x.test.mjs:4:52)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)

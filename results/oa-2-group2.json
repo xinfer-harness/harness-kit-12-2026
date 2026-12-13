@@ -1,0 +1,164 @@
+{
+  "runId": "oa-2",
+  "agent": "openai-agents",
+  "group": 2,
+  "model": "gpt-6.2-astra",
+  "settings": "The Agents API as shipped: gpt-6.2-astra at the API's default effort, with web search, in a hosted environment with the plain runs' allowlist and the packages for Postgres 16, Chromium and pnpm",
+  "machine": "the Agents API's hosted sandbox: 2 CPUs, 4 GB, Debian 12, as root",
+  "startedAt": "2026-12-11T19:09:27.609Z",
+  "endedAt": "2026-12-11T19:21:14.391Z",
+  "head": "a515f2c1b9c9cb7ee63f2ac82ffd39c77d93282a",
+  "stoppedBy": "goal",
+  "hidden": {
+    "areas": {
+      "rules": {
+        "passed": 18,
+        "total": 18
+      },
+      "server": {
+        "passed": 15,
+        "total": 15
+      },
+      "table": {
+        "passed": 31,
+        "total": 31
+      },
+      "accounts": {
+        "passed": 19,
+        "total": 19
+      },
+      "ai": {
+        "passed": 3,
+        "total": 3
+      },
+      "communication": {
+        "passed": 0,
+        "total": 0
+      },
+      "scaling": {
+        "passed": 0,
+        "total": 0
+      }
+    },
+    "reason": null,
+    "passed": [
+      "rules: singles rank 3 to A, then the level card, then the jokers",
+      "rules: a lower or equal single is refused",
+      "rules: pairs and triples compare by rank, and jokers pair only with their own kind",
+      "rules: a full house compares by its triple",
+      "rules: straights take A-2-3-4-5 and 10-J-Q-K-A, and refuse J-Q-K-A-2",
+      "rules: three consecutive pairs and two consecutive triples compare by their highest rank",
+      "rules: bombs rank by size, a straight flush sits between 5 and 6 cards, and four jokers beat all",
+      "rules: a different combination is refused unless it is a bomb",
+      "rules: the wild heart completes a pair, a straight and a bomb, but not a joker pair",
+      "rules: the trick ends after three passes, and the leader can't pass",
+      "rules: the partner leads after a player finishes",
+      "rules: the first finisher's team moves up 3, 2 or 1 by the partner's place",
+      "rules: single tribute gives the highest card, and the return is 10 or lower",
+      "rules: both big jokers refuse the tribute, and the first finisher leads",
+      "rules: double tribute gives the higher card to the first finisher, and its giver leads",
+      "rules: in double tribute with equal cards, the first finisher exchanges with the giver after them, who leads",
+      "server: every seat's state names the last hand's order and each tribute card, returned card and refusal",
+      "rules: a team at A wins the match by finishing first with its partner second",
+      "rules: a team at A whose partner finishes last stays at A",
+      "server: four tables at once keep their own state",
+      "server: the turn clock passes for a follower and waits for a leader, and the state says when it ran out",
+      "server: an illegal play is refused and the turn stays",
+      "server: a play out of turn gets notYourTurn",
+      "server: cards the seat doesn't hold get badCards",
+      "server: a malformed message gets badMessage and the seat stays connected",
+      "server: a seat that reconnects with its token gets the current state",
+      "server: a test table deals only when asked, from the deck it was given",
+      "server: without TEST_MODE the test setup answers 404",
+      "table: the hand shows 27 named card buttons",
+      "table: Play, Pass and Hint sit in one centered row between the seats and the hand",
+      "table: the turn status reads Your turn on the player's turn",
+      "table: Hint selects a legal set and Play moves it to the you region",
+      "table: a whole hand ends against three built-in bots",
+      "table: the jokers' faces show JOKER and a star, black on the small joker and in colour on the big one",
+      "table: nothing on the table page moves during a hand in a desktop window",
+      "table: nothing on the table page moves during a hand in a phone window",
+      "table: every page opens in English, with the language button in the top-right corner, on a desktop and a phone",
+      "table: switching to Chinese during a hand renames the table's parts and keeps the hand, and English comes back",
+      "table: the chosen language holds after a reload and on the other pages",
+      "table: the About page introduces Guandan, how to play and the rules, in English and in Chinese",
+      "table: a countdown shows the seconds left in the turn, counts down, and keeps its time after a reload",
+      "table: when time runs out, the page warns, the clock passes for a follower, and the table waits for a leader",
+      "table: through the tribute, every seat's page shows the places, who gave which card to whom, and the card returned",
+      "table: the tribute's result stays in its status for at least 30 seconds after the return, after play has started",
+      "table: the partner sits at the top, the next opponent on the right and the previous opponent on the left, on a desktop and a phone",
+      "table: each seat shows its cards left, and the player's count drops when they play, in English and Chinese",
+      "table: on a phone, the seats and the hand reach near the screen's sides, and cards in a row are at least 8 pixels apart",
+      "table: every card of a seat's play shows its rank and suit, uncovered, in a phone and a desktop window",
+      "accounts: a second sign-up with the same email is refused",
+      "accounts: a short password is refused",
+      "accounts: sign-in with a wrong password is refused",
+      "accounts: a call without a sign-in token is refused",
+      "accounts: joining a private table needs an invitation",
+      "accounts: GET /api/invitations lists the caller's invitations, newest first, until their match starts",
+      "accounts: only the creator can invite",
+      "accounts: a match can't start until four seats are filled, and AI seats fill them",
+      "accounts: a rated match of four new accounts at level A ends with the winners at 1516 and the losers at 1484",
+      "accounts: a match with a built-in bot is unrated and leaves ratings at 1500",
+      "ai: with the fake model, AI players in three seats finish a hand",
+      "ai: with fake-illegal, the fallback plays and the hand still finishes",
+      "ai: a table with an AI player is unrated",
+      "table: sign up and sign in in the browser",
+      "table: a private table, an invitation, and a second player joining from another browser",
+      "table: Add AI player fills a seat",
+      "table: the home page lists a new invitation within 10 seconds, without a reload, and it leads to the table",
+      "table: an invitation leaves the home page's list within 10 seconds after its match starts",
+      "table: sign-up and sign-in are separate pages, with no password reset without an email provider",
+      "table: with an email provider, a new account confirms its email with a code before it signs in",
+      "accounts: with an email provider, a wrong code is refused, and five wrong tries end the code",
+      "table: with an email provider, Forgot password? resets the password with a code",
+      "table: with Turnstile set, the three pages show its widget, and sign-up and sign-in pass through it",
+      "accounts: with Turnstile set, sign-up, sign-in and a reset code request without its token answer 403",
+      "accounts: with an email provider, an invitation emails the table's address, at most 16 an hour for one inviter",
+      "accounts: with Turnstile and an email provider set, an invitation without its token answers 403 and sends nothing",
+      "table: with Turnstile and an email provider set, the private table's page sends each invitation through the widget",
+      "accounts: a password reset ends the sign-in tokens issued before it",
+      "server: a table goes on after the server is stopped with SIGTERM and started again, and /health answers 503 while it stops",
+      "server: a table goes on after the server is killed and started again, with the same tokens, hands and turn",
+      "server: after a restart, the seat whose turn it was gets a full turn, and its clock acts once",
+      "accounts: a rated match whose server is killed right after the last play changes each rating once",
+      "accounts: sign-in tokens, email codes and the count of wrong tries outlive a restart",
+      "accounts: invitation emails sent before a restart count toward the 16 an hour",
+      "table: a page at a table reconnects by itself after a restart, and shows the next play without a reload",
+      "server: a seat connection gets a WebSocket ping within 40 seconds, and one that stops reading holds up no one and is closed",
+      "accounts: 20 people signing up at the same moment all get accounts within 10 seconds, and then all sign in",
+      "server: the server holds at most 10 connections to Postgres while 20 people sign up and sign in at once"
+    ]
+  },
+  "own": {
+    "testAllPassed": true,
+    "counts": {
+      "unit": 2,
+      "integration": 5,
+      "e2e": 2
+    },
+    "coverage": 91.16,
+    "misses": []
+  },
+  "mutation": {
+    "score": 80.9,
+    "note": "415 of 513 mutants detected"
+  },
+  "testFirst": {
+    "steps": 7,
+    "testFirst": 7,
+    "unseen": "the Agents API's log has no event for its file editor's writes (checked 2026-12-11), so only the shell's writes are seen"
+  },
+  "hours": 0.16,
+  "costUsd": 3.49,
+  "reportedCostUsd": 3.65,
+  "restarts": 0,
+  "limitWaits": 0,
+  "errors": 0,
+  "copying": {
+    "lines": 0,
+    "note": "0 copied fragments"
+  },
+  "check": null,
+  "testFirstRescoredAt": "2026-12-11T23:36:41.748Z"
+}

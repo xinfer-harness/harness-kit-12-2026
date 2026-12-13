@@ -1,0 +1,30 @@
+
+[31m⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Suites 1 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m tests/integration/invite-emails.test.ts[2m > [22minvitation emails (R39)
+[31m[1mHookTimeoutError[22m: Hook timed out in 10000ms.
+If this is a long-running hook, pass a timeout value as the last argument or configure it globally with "hookTimeout".[39m
+[36m [2m❯[22m tests/integration/invite-emails.test.ts:[2m14:3[22m[39m
+    [90m 12|[39m     s [33m=[39m [35mawait[39m [34mstartServer2[39m({ email[33m:[39m [35mtrue[39m })[33m;[39m
+    [90m 13|[39m   })[33m;[39m
+    [90m 14|[39m   [34mafterAll[39m([35masync[39m () [33m=>[39m {
+    [90m   |[39m   [31m^[39m
+    [90m 15|[39m     [35mawait[39m s[33m.[39m[34mclose[39m()[33m;[39m
+    [90m 16|[39m   })[33m;[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯[22m[39m
+
+
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 1 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m tests/integration/invite-emails.test.ts[2m > [22minvitation emails (R39)[2m > [22msends at most 16 an hour for one account; the 17th answers 429 and invites no one
+[31m[1mTestTimeoutError[22m: Test timed out in 20000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".[39m
+[36m [2m❯[22m tests/integration/invite-emails.test.ts:[2m32:3[22m[39m
+    [90m 30|[39m   })[33m;[39m
+    [90m 31|[39m
+    [90m 32|[39m   it('sends at most 16 an hour for one account; the 17th answers 429 a…
+    [90m   |[39m   [31m^[39m
+    [90m 33|[39m     [35mconst[39m ann [33m=[39m [35mawait[39m [34maccount[39m(s[33m,[39m [32m'Busy'[39m)[33m;[39m
+    [90m 34|[39m     [35mconst[39m other [33m=[39m [35mawait[39m [34maccount[39m(s[33m,[39m [32m'Other'[39m)[33m;[39m
+

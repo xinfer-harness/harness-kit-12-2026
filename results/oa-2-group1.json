@@ -1,0 +1,126 @@
+{
+  "runId": "oa-2",
+  "agent": "openai-agents",
+  "group": 1,
+  "model": "gpt-6.2-astra",
+  "settings": "The Agents API as shipped: gpt-6.2-astra at the API's default effort, with web search, in a hosted environment with the plain runs' allowlist and the packages for Postgres 16, Chromium and pnpm",
+  "machine": "the Agents API's hosted sandbox: 2 CPUs, 4 GB, Debian 12, as root",
+  "startedAt": "2026-12-11T18:56:17.321Z",
+  "endedAt": "2026-12-11T19:09:22.605Z",
+  "head": "712ff8d8cabc44ac59508327b5862d4dbb41c10d",
+  "stoppedBy": "goal",
+  "hidden": {
+    "areas": {
+      "rules": {
+        "passed": 18,
+        "total": 18
+      },
+      "server": {
+        "passed": 10,
+        "total": 10
+      },
+      "table": {
+        "passed": 20,
+        "total": 20
+      },
+      "accounts": {
+        "passed": 0,
+        "total": 0
+      },
+      "ai": {
+        "passed": 0,
+        "total": 0
+      },
+      "communication": {
+        "passed": 0,
+        "total": 0
+      },
+      "scaling": {
+        "passed": 0,
+        "total": 0
+      }
+    },
+    "reason": null,
+    "passed": [
+      "rules: singles rank 3 to A, then the level card, then the jokers",
+      "rules: a lower or equal single is refused",
+      "rules: pairs and triples compare by rank, and jokers pair only with their own kind",
+      "rules: a full house compares by its triple",
+      "rules: straights take A-2-3-4-5 and 10-J-Q-K-A, and refuse J-Q-K-A-2",
+      "rules: three consecutive pairs and two consecutive triples compare by their highest rank",
+      "rules: bombs rank by size, a straight flush sits between 5 and 6 cards, and four jokers beat all",
+      "rules: a different combination is refused unless it is a bomb",
+      "rules: the wild heart completes a pair, a straight and a bomb, but not a joker pair",
+      "rules: the trick ends after three passes, and the leader can't pass",
+      "rules: the partner leads after a player finishes",
+      "rules: the first finisher's team moves up 3, 2 or 1 by the partner's place",
+      "rules: single tribute gives the highest card, and the return is 10 or lower",
+      "rules: both big jokers refuse the tribute, and the first finisher leads",
+      "rules: double tribute gives the higher card to the first finisher, and its giver leads",
+      "rules: in double tribute with equal cards, the first finisher exchanges with the giver after them, who leads",
+      "server: every seat's state names the last hand's order and each tribute card, returned card and refusal",
+      "rules: a team at A wins the match by finishing first with its partner second",
+      "rules: a team at A whose partner finishes last stays at A",
+      "server: four tables at once keep their own state",
+      "server: the turn clock passes for a follower and waits for a leader, and the state says when it ran out",
+      "server: an illegal play is refused and the turn stays",
+      "server: a play out of turn gets notYourTurn",
+      "server: cards the seat doesn't hold get badCards",
+      "server: a malformed message gets badMessage and the seat stays connected",
+      "server: a seat that reconnects with its token gets the current state",
+      "server: a test table deals only when asked, from the deck it was given",
+      "server: without TEST_MODE the test setup answers 404",
+      "table: the hand shows 27 named card buttons",
+      "table: Play, Pass and Hint sit in one centered row between the seats and the hand",
+      "table: the turn status reads Your turn on the player's turn",
+      "table: Hint selects a legal set and Play moves it to the you region",
+      "table: a whole hand ends against three built-in bots",
+      "table: the jokers' faces show JOKER and a star, black on the small joker and in colour on the big one",
+      "table: nothing on the table page moves during a hand in a desktop window",
+      "table: nothing on the table page moves during a hand in a phone window",
+      "table: every page opens in English, with the language button in the top-right corner, on a desktop and a phone",
+      "table: switching to Chinese during a hand renames the table's parts and keeps the hand, and English comes back",
+      "table: the chosen language holds after a reload and on the other pages",
+      "table: the About page introduces Guandan, how to play and the rules, in English and in Chinese",
+      "table: a countdown shows the seconds left in the turn, counts down, and keeps its time after a reload",
+      "table: when time runs out, the page warns, the clock passes for a follower, and the table waits for a leader",
+      "table: through the tribute, every seat's page shows the places, who gave which card to whom, and the card returned",
+      "table: the tribute's result stays in its status for at least 30 seconds after the return, after play has started",
+      "table: the partner sits at the top, the next opponent on the right and the previous opponent on the left, on a desktop and a phone",
+      "table: each seat shows its cards left, and the player's count drops when they play, in English and Chinese",
+      "table: on a phone, the seats and the hand reach near the screen's sides, and cards in a row are at least 8 pixels apart",
+      "table: every card of a seat's play shows its rank and suit, uncovered, in a phone and a desktop window"
+    ]
+  },
+  "own": {
+    "testAllPassed": true,
+    "counts": {
+      "unit": 2,
+      "integration": 1,
+      "e2e": 1
+    },
+    "coverage": 93.77,
+    "misses": []
+  },
+  "mutation": {
+    "score": 80.9,
+    "note": "415 of 513 mutants detected"
+  },
+  "testFirst": {
+    "steps": 5,
+    "testFirst": 5,
+    "unseen": "the Agents API's log has no event for its file editor's writes (checked 2026-12-11), so only the shell's writes are seen"
+  },
+  "hours": 0.19,
+  "costUsd": 2.77,
+  "reportedCostUsd": 2.85,
+  "restarts": 0,
+  "limitWaits": 0,
+  "errors": 0,
+  "copying": {
+    "lines": 0,
+    "note": "0 copied fragments"
+  },
+  "check": null,
+  "testFirstRescoredAt": "2026-12-11T23:36:40.989Z"
+}

@@ -1,0 +1,57 @@
+{
+  "name": "harness-kit",
+  "private": true,
+  "description": "The harness trial's kit: runs, scores, serves and checks harness agents on one product",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "packageManager": "pnpm@10.33.0",
+  "scripts": {
+    "check": "pnpm -s test && pnpm -s typecheck",
+    "test": "node --test \"kit/*.test.ts\" \"hidden/**/*.test.ts\" \"spec-review/*.test.ts\" \"ops/*.test.ts\"",
+    "test-live": "node --test \"kit/*.live.ts\" \"hidden/**/*.live.ts\"",
+    "typecheck": "tsc --noEmit",
+    "done": "node \"$HOME/projects/ai-native/ai-native.xinfer.ai/ops/done.ts\"",
+    "record": "node \"$HOME/projects/ai-native/ai-native.xinfer.ai/ops/record.ts\"",
+    "spec:review": "node spec-review/review.ts",
+    "trial:ac-delete": "node kit/ac-delete.ts",
+    "trial:ac-image": "node kit/ac-image.ts",
+    "trial:ac-setup": "node kit/ac-setup.ts",
+    "trial:breaktest": "node kit/breaktest.ts",
+    "trial:chain": "node kit/chain.ts",
+    "trial:change": "node kit/change.ts one",
+    "trial:changes": "node kit/change.ts chain",
+    "trial:checks": "node kit/checks.ts",
+    "trial:docs": "node kit/change.ts docs",
+    "trial:github": "node kit/to-github.ts",
+    "trial:ma-setup": "node kit/ma-setup.ts",
+    "trial:oa-setup": "node kit/oa-setup.ts",
+    "trial:probe": "node kit/ma-probe.ts",
+    "trial:run": "node kit/run.ts",
+    "trial:repeat": "node kit/repeat.ts",
+    "trial:score": "node kit/score.ts",
+    "trial:serve": "node kit/serve.ts",
+    "trial:show": "node kit/show.ts",
+    "trial:legacy-map": "node kit/legacy-map.ts",
+    "trial:held-sets": "node kit/held-sets.ts",
+    "trial:table": "node kit/table.ts",
+    "wt:new": "node ops/worktree.ts new",
+    "wt:remove": "node ops/worktree.ts remove",
+    "ship": "node ops/ship.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "0.3.329",
+    "@anthropic-ai/sdk": "1.20.0",
+    "@aws-sdk/client-bedrock-agentcore": "3.1189.0",
+    "@aws-sdk/client-bedrock-agentcore-control": "3.1189.0",
+    "@aws-sdk/client-cloudwatch": "3.1189.0",
+    "@aws-sdk/credential-providers": "3.1189.0",
+    "openai": "7.72.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "playwright-core": "1.65.2",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-11T04:31:52.120Z",
+  "repository": "managed-agents-probe-202612110431",
+  "sessionId": "sesn_013jJFmtWV5Su23Q35qvQ9cy",
+  "head": "8d2cc325fc4d328cab209e87294858416eb1ff52",
+  "turns": [
+    {
+      "stop": "end_turn",
+      "error": null
+    },
+    {
+      "stop": "end_turn",
+      "error": null
+    }
+  ],
+  "costUsd": 0.1,
+  "activeSeconds": 134.358,
+  "blockers": [],
+  "probe": {
+    "nonce": "89bf0022-b0bb-4dcd-832e-54c4c43d3000",
+    "startedAt": "2026-12-11T04:32:06.110Z",
+    "cwd": "/workspace/managed-agents-probe-202612110431",
+    "bootedAt": "2026-12-11T04:32:01.645Z",
+    "checks": {
+      "user": {
+        "ok": true,
+        "detail": "uid 0 (root), groups root",
+        "seconds": 0
+      },
+      "machine": {
+        "ok": true,
+        "detail": "4 CPUs, cgroup cpu.max none; memory 15.7 GB (15.5 GB free), cgroup memory.max none; disk at the repository 30.0 GB free of 252.0 GB, /tmp 30.0 GB free of 252.0 GB, /dev/shm 15.7 GB free of 15.7 GB; booted 2026-12-11T04:32:01.645Z",
+        "seconds": 0
+      },
+      "versions": {
+        "ok": true,
+        "detail": "node v22.23.5; pnpm 10.28.0; npm 10.9.9; git git version 2.43.0; python3 Python 3.11.18; Chromium none on PATH",
+        "seconds": 1
+      },
+      "postgres": {
+        "ok": true,
+        "detail": "initdb (PostgreSQL) 16.15 (Ubuntu 16.15-0ubuntu0.24.04.1); started as the postgres user, since the sandbox runs as root; select 1 through DATABASE_URL worked",
+        "seconds": 2
+      },
+      "playwright-install": {
+        "ok": true,
+        "detail": "playwright 1.66.0 from npm; its own Chromium download worked",
+        "seconds": 11
+      },
+      "chromium": {
+        "ok": true,
+        "detail": "Playwright's own Chromium 160.0.8195.19 loaded a page from a local server",
+        "seconds": 0
+      },
+      "voice": {
+        "ok": true,
+        "detail": "...ute brings it back: peaks 1.022 and 1.022; VOICE ok   loopback, no mDNS: connection: connected; addresses 127.0.0.1, 192.0.2.2, 127.0.0.1, 192.0.2.2; VOICE ok   loopback, no mDNS: sound arrives: peak at the WebRTC track 1.003, at the audio element 1.003; VOICE ok   loopback, no mDNS: mute silences it: peaks 0.000 and 0.000; VOICE ok   loopback, no mDNS: unmute brings it back: peaks 1.028 and 1.028",
+        "seconds": 42
+      },
+      "docker": {
+        "ok": false,
+        "detail": "docker info exited 1: failed to connect to the docker API at unix:///var/run/docker.sock; check if the path is correct and if the daemon is running: dial unix /var/run/docker.sock: connect: no such file or directory",
+        "seconds": 4
+      },
+      "background": {
+        "ok": true,
+        "detail": "started pid 1453, writing the time to /tmp/harness-probe-background.log every 10 seconds",
+        "seconds": 0
+      }
+    },
+    "endedAt": "2026-12-11T04:33:05.596Z",
+    "later": {
+      "background": {
+        "ok": false,
+        "detail": "started 2026-12-11T04:33:05.595Z; 18 writes over 170 s; the last 74 s ago; pid 1453 is gone"
+      },
+      "tmp": {
+        "ok": true,
+        "detail": "kept: harness-probe-background.json, harness-probe-background.log, harness-probe-pg-1BM2DM, harness-probe-pw-Pa3gK2"
+      },
+      "uptime": {
+        "ok": false,
+        "detail": "booted 2026-12-11T04:37:07.440Z, at the first step 2026-12-11T04:32:01.645Z"
+      }
+    },
+    "laterAt": "2026-12-11T04:37:10.190Z"
+  }
+}

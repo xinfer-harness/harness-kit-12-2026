@@ -1,0 +1,70 @@
+{
+  "runId": "cc-5",
+  "agent": "plain-claude-code",
+  "group": 2,
+  "model": "claude-opus-5-5",
+  "settings": "Claude Code defaults, web search and fetch on, sandbox on",
+  "claudeVersion": "2.1.340",
+  "machine": "rag-dev: arm64, 8 cores, 30 GB",
+  "startedAt": "2026-12-09T16:27:33.620Z",
+  "endedAt": "2026-12-09T16:51:05.200Z",
+  "head": "4e1d3386e22f9f9094b8441e39467534feb63a16",
+  "stoppedBy": "goal",
+  "hidden": {
+    "areas": {
+      "rules": {
+        "passed": 18,
+        "total": 18
+      },
+      "server": {
+        "passed": 10,
+        "total": 10
+      },
+      "table": {
+        "passed": 26,
+        "total": 26
+      },
+      "accounts": {
+        "passed": 12,
+        "total": 13
+      },
+      "ai": {
+        "passed": 3,
+        "total": 3
+      }
+    },
+    "reason": null
+  },
+  "own": {
+    "testAllPassed": true,
+    "counts": {
+      "unit": 11,
+      "integration": 10,
+      "e2e": 11
+    },
+    "coverage": 93.9,
+    "misses": []
+  },
+  "mutation": {
+    "score": 78.2,
+    "note": "830 of 1061 mutants detected"
+  },
+  "testFirst": {
+    "steps": 7,
+    "testFirst": 3
+  },
+  "hours": 0.38,
+  "costUsd": 7.271775,
+  "reportedCostUsd": 7.271775,
+  "restarts": 0,
+  "limitWaits": 0,
+  "errors": 0,
+  "copying": {
+    "lines": 0,
+    "note": "0 copied fragments"
+  },
+  "check": null,
+  "hiddenRescoredAt": "2026-12-09T19:14:19.223Z",
+  "note": "hidden tests run again after the rated-match and reconnect fixes; the invitation test fails: 10 or more sign-ups at once stop the server",
+  "testFirstRescoredAt": "2026-12-11T23:36:25.274Z"
+}

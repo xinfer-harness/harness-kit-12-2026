@@ -1,0 +1,17 @@
+     [33m[2m✓[22m[39m plays hands until a team wins at level A, with tribute between hands[33m 595[2mms[22m[39m
+   [32m✓[39m many tables at once (R10) [2m(2)[22m
+     [33m[2m✓[22m[39m plays hands on several tables together, each with its own state[33m 521[2mms[22m[39m
+     [33m[2m✓[22m[39m deals the next hand by itself after a hand ends, on a table that is not a test table (R15)[33m 506[2mms[22m[39m
+ [31m❯[39m tests/integration/invite-emails.test.ts [2m([22m[2m4 tests[22m[2m | [22m[31m1 failed[39m[2m)[22m[33m 31325[2mms[22m[39m
+   [31m❯[39m invitation emails (R39) [2m(2)[22m
+     [33m[2m✓[22m[39m each invitation sends an email naming the inviter, with the address of the table page[33m 512[2mms[22m[39m
+[31m     [31m×[31m sends at most 16 an hour for one account; the 17th answers 429 and invites no one[39m[33m 20011[2mms[22m[39m
+   [32m✓[39m invitations without an email provider [2m(1)[22m
+     [33m[2m✓[22m[39m have no limit[33m 412[2mms[22m[39m
+   [32m✓[39m invitations with Turnstile and an email provider (R39) [2m(1)[22m
+     [32m✓[39m each invitation needs a new token, checked before the email is sent[32m 292[2mms[22m[39m
+
+[2m Test Files [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m22 passed[39m[22m[90m (23)[39m
+[2m      Tests [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m225 passed[39m[22m[90m (226)[39m
+[2m   Start at [22m 09:49:24
+[2m   Duration [22m 35.16s[2m (tests 90%, import 5%, transform 4%, worker 1%)[22m

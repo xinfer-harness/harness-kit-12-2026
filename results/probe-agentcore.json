@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-12T11:54:30.561Z",
+  "harness": "harness_trial_probe",
+  "harnessId": "harness_trial_probe-jUG4e8Hmbq",
+  "runtimeId": "harness_harness_trial_probe-qLfUfHEab7",
+  "model": "amazon.ergo-1.0",
+  "imageTag": "43451a343a46",
+  "sessionId": "probe-202612121154-c75510d5-ddec-4426-9a84-14e236352fd7",
+  "head": "ccae7d37c405a3aa83dd196ce1e038b92ef10022",
+  "turns": [
+    {
+      "name": "probe",
+      "stop": "end_turn",
+      "error": null,
+      "seconds": 66
+    },
+    {
+      "name": "later",
+      "stop": "end_turn",
+      "error": null,
+      "seconds": 11
+    },
+    {
+      "name": "tools",
+      "stop": "end_turn",
+      "error": null,
+      "seconds": 10
+    },
+    {
+      "name": "stop",
+      "stop": "dropped",
+      "error": null,
+      "seconds": 44
+    },
+    {
+      "name": "recall",
+      "stop": "end_turn",
+      "error": null,
+      "seconds": 16
+    }
+  ],
+  "usage": {
+    "inputTokens": 64,
+    "outputTokens": 2330,
+    "cacheReadTokens": 70733,
+    "cacheWriteTokens": 22037
+  },
+  "metric": {
+    "inputTokens": 64,
+    "outputTokens": 2330,
+    "cacheReadTokens": 70733,
+    "cacheWriteTokens": 22037
+  },
+  "costUsd": 0.08,
+  "pieceBytes": 262144,
+  "sendPieceBytes": 65536,
+  "kit": {
+    "bundle-in": {
+      "ok": true,
+      "detail": "loaded ebc71ea5 in 13 s, in pieces of 65536 bytes"
+    },
+    "command-during-turn": {
+      "ok": true,
+      "detail": "exit 0 in 0 s while the turn ran: 2026-12-12T11:55:19Z"
+    },
+    "cwd": {
+      "ok": true,
+      "detail": "/"
+    },
+    "caching": {
+      "ok": true,
+      "detail": "33731 cache reads and 6703 cache writes over the first two turns"
+    },
+    "log-fields": {
+      "ok": true,
+      "detail": "{\"edit\":[\"new_str\",\"old_str\",\"path\"],\"shell\":[\"command\",\"timeout\"],\"write\":[\"content\",\"path\"]}"
+    },
+    "stop-ends-turn": {
+      "ok": true,
+      "detail": "the turn ended 11 s after StopRuntimeSession, with dropped"
+    },
+    "resume-keeps-conversation": {
+      "ok": true,
+      "detail": "/mnt/run/marker contains: marker-5f41c804-b58e-4024-9331-d3f2f3e2a4fd\nThe command was: sleep 600"
+    },
+    "resume-keeps-storage": {
+      "ok": true,
+      "detail": "the marker written before the stop was still there"
+    },
+    "bundle-out": {
+      "ok": true,
+      "detail": "the agent's commit: 88a912b0 in 4 s; the later commit: 80efc877 in 4 s; a 4 MB commit: ccae7d37 in 6 s (commit made in 7 s)"
+    },
+    "cloudwatch": {
+      "ok": true,
+      "detail": "caught up with the stream's 95164 tokens 1 min after the last turn: {\"inputTokens\":64,\"outputTokens\":2330,\"cacheReadTokens\":70733,\"cacheWriteTokens\":22037}"
+    }
+  },
+  "ruling": {
+    "blockers": [],
+    "group3Blockers": [],
+    "fallback": false,
+    "shellInRepo": false,
+    "credentialsReadable": true
+  },
+  "probe": {
+    "nonce": "5f41c804-b58e-4024-9331-d3f2f3e2a4fd",
+    "startedAt": "2026-12-12T11:54:51.565Z",
+    "cwd": "/mnt/run/repo",
+    "bootedAt": "2026-12-12T11:52:19.395Z",
+    "checks": {
+      "user": {
+        "ok": true,
+        "detail": "uid 0 (root), groups root",
+        "seconds": 0
+      },
+      "machine": {
+        "ok": true,
+        "detail": "2 CPUs, cgroup cpu.max none; memory 7.8 GB (7.0 GB free), cgroup memory.max none; disk at the repository 1.0 GB free of 1.0 GB, /tmp 5.2 GB free of 9.7 GB, /dev/shm 0.1 GB free of 0.1 GB; booted 2026-12-12T11:52:19.395Z",
+        "seconds": 0
+      },
+      "versions": {
+        "ok": true,
+        "detail": "node v24.23.0; pnpm 10.33.0; npm 11.21.3; git git version 2.43.0; python3 missing; Chromium none on PATH",
+        "seconds": 0
+      },
+      "postgres": {
+        "ok": true,
+        "detail": "initdb (PostgreSQL) 16.16 (Ubuntu 16.16-0ubuntu0.24.04.1); started as the postgres user, since the sandbox runs as root; select 1 through DATABASE_URL worked",
+        "seconds": 1
+      },
+      "playwright-install": {
+        "ok": true,
+        "detail": "playwright 1.66.0 from npm; its own Chromium download worked",
+        "seconds": 11
+      },
+      "chromium": {
+        "ok": true,
+        "detail": "Playwright's own Chromium 160.0.8195.19 loaded a page from a local server",
+        "seconds": 0
+      },
+      "voice": {
+        "ok": true,
+        "detail": "....0.2, 169.254.53.53, ::1, <public address>, 127.0.0.1, 169.254.0.2, 169.254.53.53, ::1, <public address>; VOICE ok   loopback, no mDNS: sound arrives: peak at the WebRTC track 1.029, at the audio element 1.029; VOICE ok   loopback, no mDNS: mute silences it: peaks 0.000 and 0.000; VOICE ok   loopback, no mDNS: unmute brings it back: peaks 1.023 and 1.023",
+        "seconds": 42
+      },
+      "docker": {
+        "ok": false,
+        "detail": "docker info exited -1: spawnSync docker ENOENT",
+        "seconds": 0
+      },
+      "credentials": {
+        "ok": true,
+        "detail": "AWS_ variables: AWS_DEFAULT_REGION, AWS_DNS_SUFFIX, AWS_EXECUTION_ENV, AWS_REGION; container credentials: no URI; 169.254.170.2: no answer; 169.254.169.254 token: 200, role credentials: 200",
+        "seconds": 0
+      },
+      "background": {
+        "ok": true,
+        "detail": "started pid 758, writing the time to /tmp/harness-probe-background.log every 10 seconds",
+        "seconds": 0
+      }
+    },
+    "endedAt": "2026-12-12T11:55:45.825Z",
+    "later": {
+      "background": {
+        "ok": true,
+        "detail": "started 2026-12-12T11:55:45.810Z; 20 writes over 191 s; the last 4 s ago; pid 758 is alive"
+      },
+      "tmp": {
+        "ok": true,
+        "detail": "kept: harness-probe-background.json, harness-probe-background.log, harness-probe-pg-ZXKuPL, harness-probe-pw-PbinKF"
+      },
+      "uptime": {
+        "ok": true,
+        "detail": "booted 2026-12-12T11:52:19.398Z, at the first step 2026-12-12T11:52:19.395Z"
+      }
+    },
+    "laterAt": "2026-12-12T11:59:00.838Z"
+  }
+}

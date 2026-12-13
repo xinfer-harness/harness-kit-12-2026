@@ -1,0 +1,19 @@
+# Handles Sam's merged checks for the harness trial (task #175, ai-native's docs/superpowers/specs/2026-12-13-harness-trial-check-pull-requests-design.md):
+# it qualifies each one, then moves the run's production branch or opens issues, or rejects it in a comment. It writes
+# to GitHub with Sam's gh login and to ~/.local/state/ai-native/harness-checks/log, never to the repository. One model
+# call per check with notes, through Sam's Claude login.
+# Install: sudo cp harness-kit-checks.service harness-kit-checks.timer /etc/systemd/system/ && sudo systemctl daemon-reload
+#          && sudo systemctl enable --now harness-kit-checks.timer
+# Stop it: sudo systemctl disable --now harness-kit-checks.timer
+[Unit]
+Description=Sam's merged checks for the harness trial
+
+[Service]
+Type=oneshot
+User=sam
+WorkingDirectory=/home/sam/projects/harness-kit
+Environment=PATH=/home/sam/.local/bin:/usr/local/bin:/usr/bin:/bin
+Environment=HOME=/home/sam
+Nice=10
+ExecStart=/usr/bin/pnpm -s trial:checks
+TimeoutStartSec=10min

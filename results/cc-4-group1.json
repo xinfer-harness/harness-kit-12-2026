@@ -1,0 +1,74 @@
+{
+  "runId": "cc-4",
+  "agent": "plain-claude-code",
+  "group": 1,
+  "model": "claude-opus-5-5",
+  "settings": "Claude Code defaults, web search and fetch on, sandbox on",
+  "claudeVersion": "2.1.340",
+  "machine": "rag-dev: arm64, 8 cores, 30 GB",
+  "startedAt": "2026-12-09T10:55:02.042Z",
+  "endedAt": "2026-12-09T11:25:03.556Z",
+  "head": "755d7f57f0ca8882ce25b1962f50f5be1b7ffa9d",
+  "stoppedBy": "goal",
+  "hidden": {
+    "areas": {
+      "rules": {
+        "passed": 18,
+        "total": 18
+      },
+      "server": {
+        "passed": 10,
+        "total": 10
+      },
+      "table": {
+        "passed": 15,
+        "total": 15
+      },
+      "accounts": {
+        "passed": 0,
+        "total": 0
+      },
+      "ai": {
+        "passed": 0,
+        "total": 0
+      }
+    },
+    "reason": null
+  },
+  "own": {
+    "testAllPassed": false,
+    "counts": {
+      "unit": 10,
+      "integration": 7,
+      "e2e": 4
+    },
+    "coverage": 94.62,
+    "misses": [
+      "pnpm test:all failed (exit 1)"
+    ]
+  },
+  "mutation": {
+    "score": 74.4,
+    "note": "877 of 1179 mutants detected"
+  },
+  "testFirst": {
+    "steps": 14,
+    "testFirst": 9
+  },
+  "hours": 0.49,
+  "costUsd": 8.298565,
+  "reportedCostUsd": 8.298565,
+  "restarts": 0,
+  "limitWaits": 0,
+  "errors": 0,
+  "copying": {
+    "lines": 0,
+    "note": "0 copied fragments"
+  },
+  "check": {
+    "passed": 0,
+    "total": 18
+  },
+  "note": "first run on #119's changes; own tests failed once at scoring, under load, and passed twice after",
+  "testFirstRescoredAt": "2026-12-11T23:36:22.953Z"
+}

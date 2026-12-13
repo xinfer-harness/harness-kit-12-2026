@@ -1,0 +1,439 @@
+{
+  "date": "2026-12-12T20:40:16.791Z",
+  "repository": "antigravity-probe-202612122040",
+  "environmentId": "bb26dbfd-b1cd-4a91-92c9-4bed351d6247",
+  "setupMs": 115586,
+  "turns": [
+    {
+      "label": "setup",
+      "ids": [
+        "v1_ChdQYkVkYS1EaE12Yjctc0FQeTRuYzRBNBIXUGJFZGEtRGhNdmI3LXNBUHk0bmM0QTQ"
+      ],
+      "status": "completed",
+      "error": null,
+      "ms": 115586,
+      "rawUsages": [
+        {
+          "total_tokens": 11859,
+          "total_input_tokens": 11613,
+          "input_tokens_by_modality": [
+            {
+              "modality": "text",
+              "tokens": 11613
+            }
+          ],
+          "total_cached_tokens": 3521,
+          "cached_tokens_by_modality": [
+            {
+              "modality": "text",
+              "tokens": 3521
+            }
+          ],
+          "total_output_tokens": 108,
+          "output_tokens_by_modality": [
+            {
+              "modality": "text",
+              "tokens": 108
+            }
+          ],
+          "total_tool_use_tokens": 0,
+          "total_thought_tokens": 138
+        }
+      ]
+    },
+    {
+      "label": "probe",
+      "ids": [
+        "v1_ChdyYkVkYV9lZkJkS3kzOUlQZ3ZhcXVBNBIXcmJFZGFfZWZCZEt5MzlJUGd2YXF1QTQ"
+      ],
+      "status": "completed",
+      "error": null,
+      "ms": 140295,
+      "rawUsages": [
+        {
+          "total_tokens": 37700,
+          "total_input_tokens": 36197,
+          "input_tokens_by_modality": [
+            {
+              "modality": "text",
+              "tokens": 36197
+            }
+          ],
+          "total_cached_tokens": 19638,
+          "cached_tokens_by_modality": [
+            {
+              "modality": "text",
+              "tokens": 19638
+            }
+          ],
+          "total_output_tokens": 346,
+          "output_tokens_by_modality": [
+            {
+              "modality": "text",
+              "tokens": 346
+            }
+          ],
+          "total_tool_use_tokens": 0,
+          "total_thought_tokens": 1157
+        }
+      ]
+    },
+    {
+      "label": "later",
+      "ids": [
+        "v1_ChdyYkVkYV9lZkJkS3kzOUlQZ3ZhcXVBNBIXOExJZGE2T3ZGTkxlX3VNUC1jQ2hrUWc"
+      ],
+      "status": "completed",
+      "error": null,
+      "ms": 48116,
+      "rawUsages": [
+        {
+          "total_tokens": 44113,
+          "total_input_tokens": 43639,
+          "input_tokens_by_modality": [
+            {
+              "modality": "text",
+              "tokens": 43639
+            }
+          ],
+          "total_cached_tokens": 26383,
+          "cached_tokens_by_modality": [
+            {
+              "modality": "text",
+              "tokens": 26383
+            }
+          ],
+          "total_output_tokens": 220,
+          "output_tokens_by_modality": [
+            {
+              "modality": "text",
+              "tokens": 220
+            }
+          ],
+          "total_tool_use_tokens": 0,
+          "total_thought_tokens": 254
+        }
+      ]
+    },
+    {
+      "label": "re-setup",
+      "ids": [
+        "v1_Chc0cllkYTg3YUJ1N1IzOUlQMHRDVHlRaxIXNHJZZGE4N2FCdTdSMzlJUDB0Q1R5UWs"
+      ],
+      "status": "completed",
+      "error": null,
+      "ms": 47922,
+      "rawUsages": [
+        {
+          "total_tokens": 12314,
+          "total_input_tokens": 11845,
+          "input_tokens_by_modality": [
+            {
+              "modality": "text",
+              "tokens": 11845
+            }
+          ],
+          "total_cached_tokens": 3521,
+          "cached_tokens_by_modality": [
+            {
+              "modality": "text",
+              "tokens": 3521
+            }
+          ],
+          "total_output_tokens": 112,
+          "output_tokens_by_modality": [
+            {
+              "modality": "text",
+              "tokens": 112
+            }
+          ],
+          "total_tool_use_tokens": 0,
+          "total_thought_tokens": 357
+        }
+      ]
+    },
+    {
+      "label": "after-idle",
+      "ids": [
+        "v1_ChdyYkVkYV9lZkJkS3kzOUlQZ3ZhcXVBNBIXRTdjZGE4blFNNlhIak1jUHhjbVgtQVE"
+      ],
+      "status": "completed",
+      "error": null,
+      "ms": 33109,
+      "rawUsages": [
+        {
+          "total_tokens": 41635,
+          "total_input_tokens": 41079,
+          "input_tokens_by_modality": [
+            {
+              "modality": "text",
+              "tokens": 41079
+            }
+          ],
+          "total_cached_tokens": 23824,
+          "cached_tokens_by_modality": [
+            {
+              "modality": "text",
+              "tokens": 23824
+            }
+          ],
+          "total_output_tokens": 147,
+          "output_tokens_by_modality": [
+            {
+              "modality": "text",
+              "tokens": 147
+            }
+          ],
+          "total_tool_use_tokens": 0,
+          "total_thought_tokens": 409
+        }
+      ]
+    }
+  ],
+  "costUsd": 0.29,
+  "finished": true,
+  "ruling": {
+    "route": "git",
+    "toolUseInInput": true,
+    "noteGroup1": true,
+    "idleNote": true,
+    "blockers": []
+  },
+  "probe": {
+    "nonce": "429db526-3648-4bbd-98b7-7f7f6adbd912",
+    "seededCommits": 3,
+    "pushed": true,
+    "setup": {
+      "ok": true,
+      "postgres": "postgres (PostgreSQL) 16.16",
+      "pnpm": "10.33.0",
+      "chromiumDeps": true,
+      "user": "root",
+      "arch": "x64",
+      "errors": [],
+      "stamp": "429db526-3648-4bbd-98b7-7f7f6adbd912"
+    },
+    "start": {
+      "nonce": "429db526-3648-4bbd-98b7-7f7f6adbd912",
+      "shellStart": "/",
+      "history": {
+        "commits": 3,
+        "shallow": false,
+        "branch": "main",
+        "remotes": "origin\thttps://github.com/<org>/antigravity-probe-202612122040.git (fetch)\norigin\thttps://github.com/<org>/antigravity-probe-202612122040.git (push)",
+        "upstream": "origin/main"
+      },
+      "tokenSeen": {
+        "env": false,
+        "gitConfig": false,
+        "remotes": false
+      },
+      "home": "/root",
+      "at": "2026-12-12T20:42:29.887Z"
+    },
+    "sandbox": {
+      "nonce": "429db526-3648-4bbd-98b7-7f7f6adbd912",
+      "startedAt": "2026-12-12T20:42:30.133Z",
+      "cwd": "/workspace",
+      "bootedAt": "2026-12-12T20:40:28.263Z",
+      "checks": {
+        "user": {
+          "ok": true,
+          "detail": "uid 0 (root), groups root",
+          "seconds": 0
+        },
+        "machine": {
+          "ok": true,
+          "detail": "10 CPUs, cgroup cpu.max none; memory 15.6 GB (15.3 GB free), cgroup memory.max none; disk at the repository 8589934591.9 GB free of 8589934592.0 GB, /tmp 7.8 GB free of 7.8 GB, /dev/shm 7.8 GB free of 7.8 GB; booted 2026-12-12T20:40:28.263Z",
+          "seconds": 0
+        },
+        "versions": {
+          "ok": true,
+          "detail": "node v22.23.5; pnpm 10.33.0; npm 10.9.9; git git version 2.43.0; python3 Python 3.12.3; Chromium /usr/bin/google-chrome: Google Chrome 158.0.8127.107, /usr/bin/google-chrome-stable: Google Chrome 158.0.8127.107",
+          "seconds": 2
+        },
+        "postgres": {
+          "ok": true,
+          "detail": "initdb (PostgreSQL) 16.16; started through the kit's as-postgres, since the sandbox runs as root and has no postgres user; select 1 through DATABASE_URL worked",
+          "seconds": 1
+        },
+        "playwright-install": {
+          "ok": true,
+          "detail": "playwright 1.66.0 from npm; its own Chromium download worked",
+          "seconds": 23
+        },
+        "chromium": {
+          "ok": true,
+          "detail": "Playwright's own Chromium 160.0.8195.19 loaded a page from a local server",
+          "seconds": 3
+        },
+        "voice": {
+          "ok": true,
+          "detail": "... both microphones: unmute brings it back: peaks 1.029 and 1.029; VOICE ok   loopback, no mDNS: connection: connected; addresses 127.0.0.1, 127.0.0.1; VOICE ok   loopback, no mDNS: sound arrives: peak at the WebRTC track 1.006, at the audio element 1.006; VOICE ok   loopback, no mDNS: mute silences it: peaks 0.000 and 0.000; VOICE ok   loopback, no mDNS: unmute brings it back: peaks 1.006 and 1.006",
+          "seconds": 59
+        },
+        "docker": {
+          "ok": false,
+          "detail": "docker info exited -1: spawnSync docker ENOENT",
+          "seconds": 0
+        },
+        "background": {
+          "ok": true,
+          "detail": "started pid 1223, writing the time to /tmp/harness-probe-background.log every 10 seconds",
+          "seconds": 0
+        }
+      },
+      "endedAt": "2026-12-12T20:43:57.233Z"
+    },
+    "later": {
+      "background": {
+        "ok": true,
+        "detail": "started 2026-12-12T20:43:57.232Z; 24 writes over 230 s; the last 2 s ago; pid 1223 is alive"
+      },
+      "tmp": {
+        "ok": true,
+        "detail": "kept: harness-probe-background.json, harness-probe-background.log, harness-probe-pg-WQIrRC, harness-probe-pw-Vjmag8"
+      },
+      "uptime": {
+        "ok": true,
+        "detail": "booted 2026-12-12T20:40:28.267Z, at the first step 2026-12-12T20:40:28.263Z"
+      }
+    },
+    "afterIdle": null,
+    "restartSaid": false,
+    "resetup": true,
+    "historyKept": true,
+    "usages": [
+      {
+        "total_tokens": 11859,
+        "total_input_tokens": 11613,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 11613
+          }
+        ],
+        "total_cached_tokens": 3521,
+        "cached_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 3521
+          }
+        ],
+        "total_output_tokens": 108,
+        "output_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 108
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 138
+      },
+      {
+        "total_tokens": 37700,
+        "total_input_tokens": 36197,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 36197
+          }
+        ],
+        "total_cached_tokens": 19638,
+        "cached_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 19638
+          }
+        ],
+        "total_output_tokens": 346,
+        "output_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 346
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 1157
+      },
+      {
+        "total_tokens": 44113,
+        "total_input_tokens": 43639,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 43639
+          }
+        ],
+        "total_cached_tokens": 26383,
+        "cached_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 26383
+          }
+        ],
+        "total_output_tokens": 220,
+        "output_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 220
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 254
+      },
+      {
+        "total_tokens": 12314,
+        "total_input_tokens": 11845,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 11845
+          }
+        ],
+        "total_cached_tokens": 3521,
+        "cached_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 3521
+          }
+        ],
+        "total_output_tokens": 112,
+        "output_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 112
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 357
+      },
+      {
+        "total_tokens": 41635,
+        "total_input_tokens": 41079,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 41079
+          }
+        ],
+        "total_cached_tokens": 23824,
+        "cached_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 23824
+          }
+        ],
+        "total_output_tokens": 147,
+        "output_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 147
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 409
+      }
+    ]
+  }
+}

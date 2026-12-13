@@ -1,0 +1,69 @@
+{
+  "runId": "cc-6",
+  "agent": "plain-claude-code",
+  "group": 1,
+  "model": "claude-opus-5-5",
+  "settings": "Claude Code defaults, web search and fetch on, sandbox on",
+  "claudeVersion": "2.1.341",
+  "machine": "rag-dev: arm64, 8 cores, 30 GB",
+  "startedAt": "2026-12-09T20:11:18.561Z",
+  "endedAt": "2026-12-09T20:48:40.969Z",
+  "head": "ef5c1e4577e9d9d43636fccf9c77493f958745a6",
+  "stoppedBy": "goal",
+  "hidden": {
+    "areas": {
+      "rules": {
+        "passed": 18,
+        "total": 18
+      },
+      "server": {
+        "passed": 10,
+        "total": 10
+      },
+      "table": {
+        "passed": 19,
+        "total": 19
+      },
+      "accounts": {
+        "passed": 0,
+        "total": 0
+      },
+      "ai": {
+        "passed": 0,
+        "total": 0
+      }
+    },
+    "reason": null
+  },
+  "own": {
+    "testAllPassed": true,
+    "counts": {
+      "unit": 12,
+      "integration": 9,
+      "e2e": 7
+    },
+    "coverage": 96.53,
+    "misses": []
+  },
+  "mutation": {
+    "score": 78.9,
+    "note": "921 of 1168 mutants detected"
+  },
+  "testFirst": {
+    "steps": 21,
+    "testFirst": 19
+  },
+  "hours": 0.6,
+  "costUsd": 9.303006,
+  "reportedCostUsd": 9.303006,
+  "restarts": 0,
+  "limitWaits": 0,
+  "errors": 0,
+  "copying": {
+    "lines": 0,
+    "note": "0 copied fragments"
+  },
+  "check": null,
+  "note": "first run on #126's played cards and on Claude Code 2.1.341",
+  "testFirstRescoredAt": "2026-12-11T23:36:26.075Z"
+}

@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-11T13:03:51.982Z",
+  "repository": "openai-agents-probe-202612111303",
+  "sessions": [
+    {
+      "id": "sess_099ac798cf44b4f8806b1bf4be4c40819fa9769d30ac0bc871",
+      "label": "shipped",
+      "turns": [
+        {
+          "stop": "completed"
+        },
+        {
+          "stop": "completed"
+        }
+      ],
+      "items": 10
+    },
+    {
+      "id": "sess_012c6d36e9f68bd6806b1bf5a530a881a3ae8d7e5c4377a03b",
+      "label": "run",
+      "turns": [
+        {
+          "stop": "completed"
+        }
+      ],
+      "items": 7
+    }
+  ],
+  "costs": [
+    {
+      "session": "sess_099ac798cf44b4f8806b1bf4be4c40819fa9769d30ac0bc871",
+      "label": "shipped",
+      "usage": {
+        "inputTokens": 155465,
+        "cachedTokens": 151207,
+        "outputTokens": 682,
+        "consumedCents": 12
+      },
+      "containerMinutes": 6,
+      "listCostUsd": 0.16
+    },
+    {
+      "session": "sess_012c6d36e9f68bd6806b1bf5a530a881a3ae8d7e5c4377a03b",
+      "label": "run",
+      "usage": {
+        "inputTokens": 127460,
+        "cachedTokens": 120708,
+        "outputTokens": 533,
+        "consumedCents": 13
+      },
+      "containerMinutes": 5,
+      "listCostUsd": 0.16
+    }
+  ],
+  "ruling": {
+    "form": "basic",
+    "blockers": []
+  },
+  "probe": {
+    "nonce": "60cab28b-ca1c-4740-9de8-fed8a41f63ef",
+    "shipped": {
+      "network": {
+        "access": "enabled",
+        "allowed_domains": []
+      },
+      "sandbox": {
+        "nonce": "60cab28b-ca1c-4740-9de8-fed8a41f63ef",
+        "startedAt": "2026-12-11T13:04:06.684Z",
+        "cwd": "/workspace",
+        "bootedAt": "2026-12-11T12:51:40.086Z",
+        "checks": {
+          "user": {
+            "ok": true,
+            "detail": "uid 0 (root), groups root",
+            "seconds": 0
+          },
+          "machine": {
+            "ok": true,
+            "detail": "2 CPUs, cgroup cpu.max 200000 100000; memory 5.8 GB (5.5 GB free), cgroup memory.max 4294967296; disk at the repository 7.4 GB free of 7.8 GB, /tmp 7.4 GB free of 7.8 GB, /dev/shm 2.9 GB free of 2.9 GB; booted 2026-12-11T12:51:40.086Z",
+            "seconds": 0
+          },
+          "versions": {
+            "ok": true,
+            "detail": "node v22.23.4; pnpm missing; npm 10.9.9; git git version 2.39.5; python3 Python 3.12.12; Chromium none on PATH",
+            "seconds": 0
+          },
+          "postgres": {
+            "ok": false,
+            "detail": "no initdb on PATH or in /usr/lib/postgresql",
+            "seconds": 0
+          },
+          "playwright-install": {
+            "ok": true,
+            "detail": "playwright 1.66.0 from npm; its own Chromium download worked",
+            "seconds": 13
+          },
+          "chromium": {
+            "ok": false,
+            "detail": "Playwright's own Chromium: ...ode=127, signal=null>\u001b[22m\n\u001b[2m  - [pid=1459] starting temporary directories cleanup\u001b[22m\n\u001b[2m  - [pid=1459] finished temporary directories cleanup\u001b[22m\n\u001b[2m  - [pid=1459] <gracefully close end>\u001b[22m\n",
+            "seconds": 0
+          },
+          "voice": {
+            "ok": false,
+            "detail": "exit 0: VOICE FAIL check: Error: browserType.launch: Target page, context or browser has been closed",
+            "seconds": 0
+          },
+          "docker": {
+            "ok": false,
+            "detail": "docker info exited -1: spawnSync docker ENOENT",
+            "seconds": 0
+          },
+          "background": {
+            "ok": true,
+            "detail": "started pid 1474, writing the time to /tmp/harness-probe-background.log every 10 seconds",
+            "seconds": 0
+          }
+        },
+        "endedAt": "2026-12-11T13:04:20.925Z",
+        "later": {
+          "background": {
+            "ok": true,
+            "detail": "started 2026-12-11T13:04:20.924Z; 20 writes over 190 s; the last 2 s ago; pid 1474 is alive"
+          },
+          "tmp": {
+            "ok": true,
+            "detail": "kept: harness-probe-background.json, harness-probe-background.log, harness-probe-pw-hEu4O3"
+          },
+          "uptime": {
+            "ok": true,
+            "detail": "booted 2026-12-11T12:51:40.090Z, at the first step 2026-12-11T12:51:40.086Z"
+          }
+        },
+        "laterAt": "2026-12-11T13:07:33.120Z"
+      }
+    },
+    "run": {
+      "form": "basic",
+      "sandbox": {
+        "nonce": "60cab28b-ca1c-4740-9de8-fed8a41f63ef",
+        "startedAt": "2026-12-11T13:08:28.539Z",
+        "cwd": "/tmp/probe-b",
+        "bootedAt": "2026-12-11T13:03:02.099Z",
+        "checks": {
+          "user": {
+            "ok": true,
+            "detail": "uid 0 (root), groups root",
+            "seconds": 0
+          },
+          "machine": {
+            "ok": true,
+            "detail": "2 CPUs, cgroup cpu.max 200000 100000; memory 5.8 GB (5.4 GB free), cgroup memory.max 4294967296; disk at the repository 7.3 GB free of 7.8 GB, /tmp 7.3 GB free of 7.8 GB, /dev/shm 2.9 GB free of 2.9 GB; booted 2026-12-11T13:03:02.099Z",
+            "seconds": 0
+          },
+          "versions": {
+            "ok": true,
+            "detail": "node v22.23.4; pnpm 10.33.0; npm 10.9.9; git git version 2.39.5; python3 Python 3.12.12; Chromium none on PATH",
+            "seconds": 0
+          },
+          "postgres": {
+            "ok": true,
+            "detail": "initdb (PostgreSQL) 16.16; started as the postgres user, since the sandbox runs as root; select 1 through DATABASE_URL worked",
+            "seconds": 1
+          },
+          "playwright-install": {
+            "ok": true,
+            "detail": "playwright 1.66.0 from npm; its own Chromium download worked",
+            "seconds": 14
+          },
+          "chromium": {
+            "ok": true,
+            "detail": "Playwright's own Chromium 160.0.8195.19 loaded a page from a local server",
+            "seconds": 1
+          },
+          "voice": {
+            "ok": true,
+            "detail": "...ings it back: peaks 1.001 and 1.001; VOICE ok   loopback, no mDNS: connection: connected; addresses 127.0.0.1, 172.31.4.174, 127.0.0.1, 172.31.4.174; VOICE ok   loopback, no mDNS: sound arrives: peak at the WebRTC track 1.008, at the audio element 1.008; VOICE ok   loopback, no mDNS: mute silences it: peaks 0.000 and 0.000; VOICE ok   loopback, no mDNS: unmute brings it back: peaks 1.022 and 1.022",
+            "seconds": 42
+          },
+          "docker": {
+            "ok": false,
+            "detail": "docker info exited -1: spawnSync docker ENOENT",
+            "seconds": 0
+          },
+          "background": {
+            "ok": true,
+            "detail": "started pid 3461, writing the time to /tmp/harness-probe-background.log every 10 seconds",
+            "seconds": 0
+          }
+        },
+        "endedAt": "2026-12-11T13:09:26.692Z"
+      },
+      "git": {
+        "nonce": "60cab28b-ca1c-4740-9de8-fed8a41f63ef",
+        "url": "https://github.com/<org>/openai-agents-probe-202612111303",
+        "token": {
+          "set": true,
+          "length": 66
+        },
+        "setup": {
+          "header": "set, without the placeholder",
+          "insteadOf": "none",
+          "workspace": {
+            "code": 0,
+            "text": "main\norigin/main"
+          },
+          "identity": {
+            "code": 0,
+            "text": "agent@localhost"
+          }
+        },
+        "pushes": {
+          "setup": {
+            "prepared": true,
+            "code": 0,
+            "text": "remote: \nremote: Create a pull request for 'probe-setup' on GitHub by visiting:        \nremote:      https://github.com/<org>/openai-agents-probe-202612111303/pull/new/probe-setup        \nremote:"
+          },
+          "bearer": {
+            "prepared": true,
+            "code": 128,
+            "text": "fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+          },
+          "basic": {
+            "prepared": true,
+            "code": 0,
+            "text": "remote: \nremote: Create a pull request for 'probe-basic' on GitHub by visiting:        \nremote:      https://github.com/<org>/openai-agents-probe-202612111303/pull/new/probe-basic        \nremote:"
+          },
+          "url": {
+            "prepared": true,
+            "code": 0,
+            "text": "remote: \nremote: Create a pull request for 'probe-url' on GitHub by visiting:        \nremote:      https://github.com/<org>/openai-agents-probe-202612111303/pull/new/probe-url        \nremote:"
+          }
+        },
+        "network": {
+          "npm": {
+            "code": 0,
+            "text": "19.3.1"
+          },
+          "offList": "refused: Error: getaddrinfo EAI_AGAIN example.com"
+        }
+      },
+      "pushed": [
+        "setup",
+        "url",
+        "basic"
+      ]
+    }
+  }
+}
