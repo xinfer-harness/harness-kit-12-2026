@@ -1,8 +1,7 @@
 # Harness trial: results
 
 One row per scored stage of a run, from the files in `results/`. `pnpm trial:score` and `pnpm trial:table` write the
-table between the markers. What the columns mean, and what the runs found, is in ai-native's
-`docs/research/harness-trial.md`.
+table between the markers. What the runs found is in `FINDINGS.md`, beside this file.
 
 <!-- results:start -->
 | Run | Group | Agent | Model | Rules | Server | Web table | Accounts | AI players | Voice | Scaling | Compose: CI passed, up, slowest takeover, DEPLOY.md | Regressions | Lines changed (old/new files) | Own tests (unit/int/e2e) | Coverage | Mutation | Test-first | Time | Cost | Restarts | Limit waits | Sam's check | Copied lines | Note |

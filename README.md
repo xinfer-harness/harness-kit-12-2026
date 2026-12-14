@@ -1,7 +1,8 @@
 # harness-kit
 
 **A public snapshot.** This repository is a copy of XInfer's private `harness-kit` repository on 13 December 2026, at
-commit `b6865fb`. It has one commit. The trial is still running, so the copy leaves three things out:
+commit `b6865fb`. It started as one commit. A second, on 14 December 2026, adds what the runs found, in
+`docs/FINDINGS.md`. The trial is still running, so the copy leaves three things out:
 
 - **The hidden tests.** They score each run, and no agent may read them. `hidden/` keeps only three helpers that the
   kit's code imports: `run-hidden.ts`, `kit-control.ts` and `label.ts`. The value in `label.ts` is a stand-in.
@@ -66,9 +67,10 @@ The kit runs on rag-dev, from its main clone, `~/projects/harness-kit`. `docs/SE
 | `hidden/` | the hidden tests; no run may read them |
 | `checklists/`, `results/` | Sam's check sheets and one results file per scored stage |
 | `docs/RESULTS.md` | the results table |
+| `docs/FINDINGS.md` | what the runs found |
 | `docs/SETUP.md` | the setup on rag-dev |
 | `docs/instruction.md`, `docs/environment-note.md` | the instruction and the notes every run's agent gets |
 | `CLAUDE.md` | the rules for working on the kit |
 
-What the runs found is in ai-native's `docs/research/harness-trial.md`. The kit moved here from ai-native on
-2026-12-13 (task #179), with its history.
+What the runs found is in `docs/FINDINGS.md`. The kit moved here from ai-native on 2026-12-13 (task #179), with its
+history.
