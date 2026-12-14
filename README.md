@@ -2,7 +2,7 @@
 
 **A public snapshot.** This repository is a copy of XInfer's private `harness-kit` repository on 13 December 2026, at
 commit `b6865fb`. It started as one commit. A second, on 14 December 2026, adds what the runs found, in
-`docs/FINDINGS.md`. The trial is still running, so the copy leaves three things out:
+`docs/FINDINGS.md`. A third, the same day, adds the Apache License 2.0. The copy leaves three things out:
 
 - **The hidden tests.** They score each run, and no agent may read them. `hidden/` keeps only three helpers that the
   kit's code imports: `run-hidden.ts`, `kit-control.ts` and `label.ts`. The value in `label.ts` is a stand-in.
@@ -15,8 +15,9 @@ So some checks fail here:
   Two in `kit/score.test.ts` read hidden test files.
 - `pnpm typecheck`: 2 errors in `kit/serve.ts`. Its rated match for Sam's check uses two helpers of the hidden tests.
 
-`.env.example` lists the keys that the kit reads. Paths and links to ai-native, and to the organization
-`xinfer-harness-runs`, point to private repositories. The code has no license yet, so all rights are reserved.
+`.env.example` lists the keys that the kit reads. Paths and links to ai-native point to a private repository. In the
+organization `xinfer-harness-runs`, plain Claude Code's runs are private, and the runs of the four other harnesses are
+public. The code is under the Apache License 2.0, in `LICENSE`.
 
 ## What
 
