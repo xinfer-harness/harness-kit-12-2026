@@ -1,8 +1,14 @@
 # harness-kit
 
+**The essay about the trial:** [The Harness Builds, the Spec Decides: From Blueprint to
+Product](https://xinfer.ai/home/md/the-harness-builds-the-spec-decides). Five harnesses tried to build the Guandan
+platform with this kit, from the same spec, and four finished. Their code was different, but the product was the same.
+The essay gives each build's time, cost and hidden-test score, and what failed.
+
 **A public snapshot.** This repository is a copy of XInfer's private `harness-kit` repository on 13 December 2026, at
 commit `b6865fb`. It started as one commit. A second, on 14 December 2026, adds what the runs found, in
-`docs/FINDINGS.md`. A third, the same day, adds the Apache License 2.0. The copy leaves three things out:
+`docs/FINDINGS.md`. A third, the same day, adds the Apache License 2.0, and a fourth links the essay. The copy leaves
+three things out:
 
 - **The hidden tests.** They score each run, and no agent may read them. `hidden/` keeps only three helpers that the
   kit's code imports: `run-hidden.ts`, `kit-control.ts` and `label.ts`. The value in `label.ts` is a stand-in.
